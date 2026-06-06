@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>YouTube Playlist Merger</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body class="bg-dark text-white">
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-dark bg-black border-bottom border-secondary">
+    <div class="container">
+      <span class="navbar-brand fw-bold fs-5">
+        <i class="bi bi-collection-play-fill text-danger me-2"></i>Playlist Merger
+      </span>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero-section d-flex align-items-center min-vh-100">
+    <div class="container py-5">
+      <div class="row align-items-center g-5">
+
+        <!-- Left: copy -->
+        <div class="col-lg-6">
+          <span class="badge bg-danger mb-3 fs-6 px-3 py-2">
+            <i class="bi bi-youtube me-1"></i> YouTube &amp; YouTube Music
+          </span>
+          <h1 class="display-4 fw-bold lh-sm mb-4">
+            Merge all your playlists into&nbsp;<span class="text-danger">one</span>.
+          </h1>
+          <p class="lead text-secondary mb-4">
+            Pick any number of your YouTube or YouTube Music playlists and we'll combine
+            them into a brand-new playlist — with every duplicate automatically removed.
+          </p>
+
+          <!-- Features -->
+          <ul class="list-unstyled mb-5">
+            <li class="mb-2">
+              <i class="bi bi-check-circle-fill text-danger me-2"></i>
+              Combines videos from multiple playlists
+            </li>
+            <li class="mb-2">
+              <i class="bi bi-check-circle-fill text-danger me-2"></i>
+              Automatically removes duplicate videos
+            </li>
+            <li class="mb-2">
+              <i class="bi bi-check-circle-fill text-danger me-2"></i>
+              Works with both YouTube &amp; YouTube Music playlists
+            </li>
+            <li class="mb-2">
+              <i class="bi bi-check-circle-fill text-danger me-2"></i>
+              New playlist saved privately to your account
+            </li>
+          </ul>
+
+          <a href="/auth/login" class="btn btn-danger btn-lg px-5 py-3 shadow">
+            <i class="bi bi-google me-2"></i>Sign in with Google / YouTube
+          </a>
+          <p class="text-secondary mt-3 small">
+            We only request the permissions required to read your playlists and create a new one.
+          </p>
+        </div>
+
+        <!-- Right: illustration card -->
+        <div class="col-lg-6 d-none d-lg-block">
+          <div class="illustration-card p-4 rounded-4 border border-secondary bg-black">
+            <div class="d-flex align-items-center mb-3">
+              <div class="playlist-icon bg-danger rounded me-3 d-flex align-items-center justify-content-center" style="width:48px;height:48px;">
+                <i class="bi bi-music-note-list fs-4"></i>
+              </div>
+              <div>
+                <div class="fw-semibold">Lo-Fi Study Mix</div>
+                <small class="text-secondary">48 videos</small>
+              </div>
+              <i class="bi bi-check2-circle text-success ms-auto fs-4"></i>
+            </div>
+            <div class="d-flex align-items-center mb-3">
+              <div class="playlist-icon bg-danger rounded me-3 d-flex align-items-center justify-content-center" style="width:48px;height:48px;">
+                <i class="bi bi-collection-play fs-4"></i>
+              </div>
+              <div>
+                <div class="fw-semibold">Gym Hype Tracks</div>
+                <small class="text-secondary">62 videos</small>
+              </div>
+              <i class="bi bi-check2-circle text-success ms-auto fs-4"></i>
+            </div>
+            <div class="d-flex align-items-center mb-4">
+              <div class="playlist-icon bg-danger rounded me-3 d-flex align-items-center justify-content-center" style="width:48px;height:48px;">
+                <i class="bi bi-music-note fs-4"></i>
+              </div>
+              <div>
+                <div class="fw-semibold">Chill Weekends</div>
+                <small class="text-secondary">35 videos</small>
+              </div>
+              <i class="bi bi-check2-circle text-success ms-auto fs-4"></i>
+            </div>
+
+            <div class="text-center">
+              <div class="merge-arrow text-danger fs-2 mb-2">
+                <i class="bi bi-arrow-down-circle-fill"></i>
+              </div>
+            </div>
+
+            <div class="d-flex align-items-center p-3 rounded-3 border border-danger bg-dark">
+              <div class="playlist-icon bg-danger rounded me-3 d-flex align-items-center justify-content-center" style="width:48px;height:48px;">
+                <i class="bi bi-stars fs-4"></i>
+              </div>
+              <div>
+                <div class="fw-bold text-danger">My Mega Mix</div>
+                <small class="text-secondary">138 unique videos (7 duplicates removed)</small>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- How it works -->
+  <section class="py-5 bg-black border-top border-secondary">
+    <div class="container">
+      <h2 class="text-center fw-bold mb-5">How it works</h2>
+      <div class="row g-4 text-center">
+        <div class="col-md-4">
+          <div class="step-icon bg-danger bg-opacity-10 border border-danger rounded-circle mx-auto mb-3 d-flex align-items-center justify-content-center" style="width:72px;height:72px;">
+            <i class="bi bi-google fs-3 text-danger"></i>
+          </div>
+          <h5 class="fw-semibold">1. Sign in</h5>
+          <p class="text-secondary">Log in with your Google account. We'll ask for permission to access your YouTube playlists.</p>
+        </div>
+        <div class="col-md-4">
+          <div class="step-icon bg-danger bg-opacity-10 border border-danger rounded-circle mx-auto mb-3 d-flex align-items-center justify-content-center" style="width:72px;height:72px;">
+            <i class="bi bi-ui-checks fs-3 text-danger"></i>
+          </div>
+          <h5 class="fw-semibold">2. Select playlists</h5>
+          <p class="text-secondary">Choose two or more playlists from your library that you want to combine.</p>
+        </div>
+        <div class="col-md-4">
+          <div class="step-icon bg-danger bg-opacity-10 border border-danger rounded-circle mx-auto mb-3 d-flex align-items-center justify-content-center" style="width:72px;height:72px;">
+            <i class="bi bi-magic fs-3 text-danger"></i>
+          </div>
+          <h5 class="fw-semibold">3. Merge!</h5>
+          <p class="text-secondary">Give the new playlist a name and hit Merge. We'll create it in your YouTube account — duplicates removed.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="py-4 bg-black border-top border-secondary text-center text-secondary small">
+    <p class="mb-0">YouTube Playlist Merger &mdash; Not affiliated with YouTube or Google.</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="/js/index.js"></script>
+</body>
+</html>
